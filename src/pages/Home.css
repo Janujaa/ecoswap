@@ -1,0 +1,13 @@
+.home-container {
+  padding: 24px;
+}
+
+.item-grid {
+  display: grid;
+  /* Fix card column width so items don't enlarge when fewer match */
+  grid-template-columns: repeat(auto-fill, 260px);
+  gap: 24px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}

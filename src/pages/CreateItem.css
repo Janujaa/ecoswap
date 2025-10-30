@@ -1,0 +1,39 @@
+.create-item {
+  max-width: 500px;
+  margin: 60px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.create-item h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.create-item form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-item input,
+.create-item textarea {
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.create-item button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.create-item button:hover {
+  background-color: #15803d;
+}
